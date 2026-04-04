@@ -6,24 +6,24 @@
 ![Ups... Imagen no encontrada](./assets/Banner_GitHub.png)
 
 ### 👨‍💻 About Me
-- [cite_start]🚀 I am a Backend Developer with over 3 years of experience building scalable and secure infrastructures[cite: 19].
-- [cite_start]🏢 I am currently working as a Co-Founder and Lead Backend Developer at Override[cite: 18].
-- [cite_start]💻 I specialize in designing microservices-based ecosystems, with a solid domain in Java and fluency in Python and C++[cite: 20].
-- [cite_start]🏗️ I have an integral vision of the software lifecycle, from conceptualizing clean architectures to implementing high-availability systems, tokenization, and cybersecurity[cite: 21].
-- [cite_start]🧠 I am oriented towards solving complex problems through robust technological solutions that drive business value[cite: 22].
-- [cite_start]📨 Feel free to reach out: **dritiny@proton.me** [cite: 14] or **drinity@override.com.mx**.
+- 🚀 I am a Backend Developer with over 3 years of experience building scalable and secure infrastructures.
+- 🏢 I am currently working as a Co-Founder and Lead Backend Developer at Override.
+- 💻 I specialize in designing microservices-based ecosystems, with a solid domain in Java and fluency in Python and C++.
+- 🏗️ I have an integral vision of the software lifecycle, from conceptualizing clean architectures to implementing high-availability systems, tokenization, and cybersecurity.
+- 🧠 I am oriented towards solving complex problems through robust technological solutions that drive business value.
+- 📨 Feel free to reach out: **dritiny@proton.me** or **drinity@override.com.mx**.
 
 ### 💼 Professional Experience & Leadership
-- [cite_start]**Override Core & Infrastructure:** Leading the design and implementation of backend infrastructure for B2B and B2C technological ecosystems applying SOLID principles and Clean Architecture[cite: 18].
-- [cite_start]**STAK / Quickness Ecosystem:** Architected and developed a modular microservices ecosystem from scratch in Python (FastAPI/Flask) to optimize payment processes and access management[cite: 18]. [cite_start]Implemented asynchronous token generation and real-time validation to prevent identity spoofing[cite: 18].
-- [cite_start]**Project Lyra (AI Integration):** Developed the backend for an award-winning health tracking platform[cite: 18]. [cite_start]Implemented microservices integrating the FoodData API and Google Gemini AI for nutritional precision analysis[cite: 18].
-- [cite_start]**Override Mindstack 2025:** Co-organized the tech event and developed the automated evaluator algorithm to solve the central "Quimera" NP-Hard complexity problem[cite: 18].
-- [cite_start]**Mentorship & Education:** Technical Programming Instructor at Override Education, designing learning architectures and structuring technical study plans for new developers[cite: 18].
+- **Override Core & Infrastructure:** Leading the design and implementation of backend infrastructure for B2B and B2C technological ecosystems applying SOLID principles and Clean Architecture.
+- **STAK / Quickness Ecosystem:** Architected and developed a modular microservices ecosystem from scratch in Python (FastAPI/Flask) to optimize payment processes and access management. Implemented asynchronous token generation and real-time validation to prevent identity spoofing.
+- **Project Lyra (AI Integration):** Developed the backend for an award-winning health tracking platform. Implemented microservices integrating the FoodData API and Google Gemini AI for nutritional precision analysis.
+- **Override Mindstack 2025:** Co-organized the tech event and developed the automated evaluator algorithm to solve the central "Quimera" NP-Hard complexity problem.
+- **Mentorship & Education:** Technical Programming Instructor at Override Education, designing learning architectures and structuring technical study plans for new developers.
 
 ### 🏆 Industry Recognition & Technical Achievements
-- [cite_start]**Health & Tech Innovation Award (2025):** 1st Place at local and regional levels (Innovatec) for technical excellence and architecture in developing the Lyra and Lerna platforms[cite: 23].
-- [cite_start]**Two-Time Tech Innovation Champion (2023 & 2024):** 1st place in consecutive years for the creation and impact of the Quickness and Lyra software ecosystems[cite: 24].
-- [cite_start]**High Performance in Algorithmics:** Outstanding participant in the Coding Cup México (2021 & 2025), validating advanced skills in programming logic, data structures, and complex problem-solving under pressure[cite: 25].
+- **Health & Tech Innovation Award (2025):** First Place at local and regional levels (Innovatec) for technical excellence and architecture in developing the Lyra and Lerna platforms.
+- **Two-Time Tech Innovation Champion (2023 & 2024):** First place in consecutive years for the creation and impact of the Quickness and Lyra software ecosystems.
+- **High Performance in Algorithmics:** Outstanding participant in the Coding Cup México (2021 & 2025), validating advanced skills in programming logic, data structures, and complex problem-solving under pressure.
 
 ### ⚙️ &nbsp;GitHub Analytics
 
