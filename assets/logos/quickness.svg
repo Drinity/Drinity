@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1889.2003"
+   height="1889.9204"
+   viewBox="0 0 499.85092 500.04144"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="Logo Quickness QC.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   sodipodi:docname="Quickness.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.35355339"
+     inkscape:cx="366.28131"
+     inkscape:cy="1028.1333"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="499.85092"
+       height="500.04144"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient9"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#004aad;stop-opacity:1;"
+         offset="0"
+         id="stop9" />
+      <stop
+         style="stop-color:#5de0e6;stop-opacity:1;"
+         offset="1"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#004aad;stop-opacity:1;"
+         offset="0"
+         id="stop5" />
+      <stop
+         style="stop-color:#5de0e6;stop-opacity:1;"
+         offset="1"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient6"
+       x1="0.76095104"
+       y1="0.12566449"
+       x2="499.94232"
+       y2="500.02658"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.10163031,0,0,0.10163031,0.06876781,0.08425751)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient9"
+       id="linearGradient10"
+       x1="124.22688"
+       y1="248.8279"
+       x2="249.95045"
+       y2="375.29984"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.10163031,0,0,0.10163031,12.846096,0.16031302)" />
+  </defs>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-0.07653441,-0.09377311)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:url(#linearGradient6);stroke-width:8.46966;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path1"
+       sodipodi:type="arc"
+       sodipodi:cx="25.474058"
+       sodipodi:cy="25.499573"
+       sodipodi:rx="21.169176"
+       sodipodi:ry="21.179193"
+       sodipodi:start="1.3679486"
+       sodipodi:end="0.27282419"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="M 29.738789,46.244526 A 21.169176,21.179193 0 0 1 6.6642584,35.216298 21.169176,21.179193 0 0 1 11.037979,10.008912 21.169176,21.179193 0 0 1 36.477587,7.4063153 21.169176,21.179193 0 0 1 45.860266,31.206354" />
+    <circle
+       style="fill:url(#linearGradient10);stroke:none;stroke-width:0.10163;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path9"
+       cx="31.821949"
+       cy="31.913488"
+       r="6.350636" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Cuadrados"
+     style="display:none"
+     transform="translate(-0.07653441,-0.09377311)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="M 0,0 500.06249,499.53333"
+       id="path2" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="M 0.52916666,499.53333 499.53333,0"
+       id="path3" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect3"
+       width="500.0625"
+       height="250.29584"
+       x="0"
+       y="-0.52916664" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.07797;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect4"
+       width="249.68869"
+       height="499.45535"
+       x="0.038984522"
+       y="0.03898333" />
+  </g>
+</svg>
