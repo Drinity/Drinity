@@ -27,7 +27,7 @@ My work combines backend engineering, software architecture, cybersecurity, clou
 <table width="100%">
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.override.com.mx/quickness/"><img src="./assets/logos/quickness.svg" width="160" alt="STAK / Quickness official logo" /></a><br/>
+<a href="https://www.override.com.mx/quickness/"><img src="./assets/logos/quickness.svg" height="64" alt="STAK / Quickness official logo" /></a><br/>
 <a href="https://www.override.com.mx/quickness/"><strong>STAK / Quickness</strong></a><br/>
 <sub>TOKENIZATION &amp; ACCESS</sub><br/>
 QR payments and access management with Rust and Python microservices.<br/>
@@ -35,7 +35,7 @@ QR payments and access management with Rust and Python microservices.<br/>
 <a href="https://www.override.com.mx/quickness/">Visit website →</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://www.override.com.mx/lyra"><img src="./assets/logos/lyra.webp" width="160" alt="Lyra official logo" /></a><br/>
+<a href="https://www.override.com.mx/lyra"><img src="./assets/logos/lyra.svg" height="64" alt="Lyra official logo" /></a><br/>
 <a href="https://www.override.com.mx/lyra"><strong>Lyra</strong></a><br/>
 <sub>AI &amp; HEALTH TECHNOLOGY</sub><br/>
 Award-winning nutrition platform integrating FoodData API and Gemini AI.<br/>
@@ -46,8 +46,8 @@ Award-winning nutrition platform integrating FoodData API and Gemini AI.<br/>
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://www.override.com.mx/jukskani/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/jukskani-dark.svg" />
-<img src="./assets/logos/jukskani.svg" width="160" alt="Jukskani official logo" />
+<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/jukskani_white.svg" />
+<img src="./assets/logos/jukskani_black.svg" height="64" alt="Jukskani official logo" />
 </picture></a><br/>
 <a href="https://www.override.com.mx/jukskani/"><strong>Jukskani</strong></a><br/>
 <sub>REAL ESTATE MARKETPLACE</sub><br/>
@@ -57,8 +57,8 @@ Backend architecture and cybersecurity for Morisqueta’s real estate platform.<
 </td>
 <td width="50%" valign="top" align="center">
 <a href="https://www.override.com.mx/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/override-dark.svg" />
-<img src="./assets/logos/override.svg" width="160" alt="Override official logo" />
+<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/override_white.svg" />
+<img src="./assets/logos/override_blakc.svg" height="64" alt="Override official logo" />
 </picture></a><br/>
 <a href="https://www.override.com.mx/"><strong>Override</strong></a><br/>
 <sub>CORE ENGINEERING</sub><br/>
@@ -78,8 +78,8 @@ Retail e-commerce web infrastructure, catalog optimization and digital operation
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://morisqueta.com/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/morisqueta-dark.svg" />
-<img src="./assets/logos/morisqueta.svg" width="160" alt="Morisqueta official logo" />
+<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/morisqueta_white.svg" />
+<img src="./assets/logos/morisqueta_black.svg" height="64" alt="Morisqueta official logo" />
 </picture></a><br/>
 <a href="https://morisqueta.com/"><strong>Morisqueta</strong></a><br/>
 <sub>ENGINEERING PARTNERSHIP</sub><br/>
@@ -88,7 +88,6 @@ Software engineering collaboration through Override, including Jukskani.<br/>
 <a href="https://morisqueta.com/">Visit website →</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://www.humanidadesac.org/"><img src="./assets/logos/humanidades.svg" width="160" alt="Humanidades AC official logo" /></a><br/>
 <a href="https://www.humanidadesac.org/"><strong>Humanidades AC</strong></a><br/>
 <sub>ORGANIZATIONAL WEBSITE</sub><br/>
 Website development for the organization through Override.<br/>
@@ -99,8 +98,8 @@ Website development for the organization through Override.<br/>
 <tr>
 <td colspan="2" valign="top" align="center">
 <a href="https://www.humanidadesac.org/mrc/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/mrc-dark.svg" />
-<img src="./assets/logos/mrc.svg" width="160" alt="MRC / Misfits Robotics official logo" />
+<source media="(prefers-color-scheme: dark)" srcset="./assets/logos/misfits_white.svg" />
+<img src="./assets/logos/misfits_black.svg" height="64" alt="MRC / Misfits Robotics official logo" />
 </picture></a><br/>
 <a href="https://www.humanidadesac.org/mrc/"><strong>MRC / Misfits Robotics</strong></a><br/>
 <sub>STATE-LEVEL ROBOTICS COMPETITION</sub><br/>
