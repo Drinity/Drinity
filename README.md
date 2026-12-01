@@ -2,17 +2,9 @@
 
 # Jesús Omar Raya Morales
 
-**Backend Developer · Software Architecture**
+<img src="./assets/profile/hero.svg" width="100%" alt="Drinity — Backend Engineering and Software Architecture" />
 
-Co-Founder & Lead Backend Developer at [Override](https://override.com.mx)
-
-*Building scalable, secure and high-performance software ecosystems.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-drinity.dev-181717?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://drinity.dev)
-[![Override](https://img.shields.io/badge/Override-Company-181717?style=for-the-badge)](https://override.com.mx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-181717?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesus-omar-raya-morales-706971280)
-
-<img src="./assets/Banner_GitHub.png" alt="Drinity — GitHub banner" width="100%" />
+[Portfolio](https://drinity.dev) · [Override](https://override.com.mx) · [LinkedIn](https://linkedin.com/in/jesus-omar-raya-morales-706971280)
 
 </div>
 
@@ -26,40 +18,21 @@ My work combines backend engineering, software architecture, cybersecurity, clou
 
 ## Engineering in numbers
 
-| Experience | Token generation | Token validation | Technical leadership |
-| :---: | :---: | :---: | :---: |
-| **3+ years** | **1 million / ~1.5 s** | **97 ms minimum** | **40+ participants** |
-| Backend development | STAK / Quickness | STAK / Quickness | Mindstack 2025 |
+<img src="./assets/profile/impact.svg" alt="3+ years of experience; 1M tokens in approximately 1.5 seconds; 97 ms minimum validation; 40+ Mindstack participants" width="100%" />
 
 *Performance figures are reported project measurements, not production SLAs.*
 
 ## Selected projects
 
-### STAK / Quickness — Tokenization & access management
-
-Designed a modular microservices ecosystem from scratch for QR-based payments and access management. Developed services using Python (FastAPI and Flask), with the performance-critical token service implemented in Rust. The system supports token generation and validation for transaction and signature verification.
-
-### [Lyra](https://lyra.override.com.mx) — AI-powered nutrition and health
-
-Developed the backend of an award-winning health tracking platform, integrating the FoodData API and Google Gemini AI to support nutritional analysis of complex menus. Recognized at Innovatec 2025.
-
-### Jukskani — Real estate marketplace
-
-Designed and developed the backend architecture and cybersecurity components for a real estate marketplace for Morisqueta, spanning web, Android and iOS. Collaborated with the client's frontend teams to integrate subscription-based access to property listings across real estate agencies.
-
-### Dralisse — E-commerce
-
-Developed and maintained web infrastructure for a retail e-commerce business, contributing to digital marketing, catalog optimization and user experience.
-
-### Override Mindstack 2025 — Algorithmic evaluation
-
-Co-organized a technology event with more than 40 participants and designed the automated evaluation algorithm for Quimera, the central NP-hard computational challenge.
+<table>
+<tr><td width="50%"><img src="./assets/profile/quickness.svg" alt="STAK / Quickness"/><br/>Modular QR payment and access management system. Rust token service with Python microservices.</td><td width="50%"><a href="https://lyra.override.com.mx"><img src="./assets/profile/lyra.svg" alt="Lyra"/></a><br/>Award-winning health platform integrating FoodData API and Google Gemini for nutritional analysis.</td></tr>
+<tr><td><img src="./assets/profile/jukskani.svg" alt="Jukskani"/><br/>Backend architecture and cybersecurity for Morisqueta's real estate marketplace across web and mobile.</td><td><img src="./assets/profile/dralisse.svg" alt="Dralisse"/><br/>Retail e-commerce web infrastructure, catalog optimization and digital operations.</td></tr>
+<tr><td><img src="./assets/profile/mindstack.svg" alt="Override Mindstack"/><br/>Co-organized the 2025 event and designed the automated evaluator for the NP-hard Quimera challenge.</td><td><a href="https://override.com.mx"><img src="./assets/profile/override.svg" alt="Override"/></a><br/>Leading backend infrastructure and architectural decisions across B2B and B2C products.</td></tr>
+</table>
 
 ## Technical ecosystem
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,rust,cpp,fastapi,flask,postgres,mysql,docker,gcp,supabase,firebase,cloudflare,vercel,git,github,githubactions,idea,vscode&perline=10" alt="Technology stack" />
-</p>
+
 
 | Domain | Technologies & practices |
 | --- | --- |
@@ -100,27 +73,12 @@ Instituto Tecnológico Superior de Uruapan · Expected graduation: September 202
 
 **Languages:** Spanish (Native) · English (Professional)
 
-## GitHub analytics
-
-<p align="center">
-  <a href="https://github.com/Drinity">
-    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Drinity&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/Drinity">
-    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Drinity&layout=compact&langs_count=8&theme=transparent" alt="Most used repository languages" />
-  </a>
-</p>
-
 ---
 
 <div align="center">
 
-**Let's build something meaningful.**
+**Building scalable, secure and maintainable software.**
 
-[Portfolio](https://drinity.dev) · [Override](https://override.com.mx) · [LinkedIn](https://linkedin.com/in/jesus-omar-raya-morales-706971280) · [X](https://twitter.com/drinity_dev)
-
-[Professional email](mailto:drinity@override.com.mx) · [Personal email](mailto:dritiny@proton.me)
-
-*Drinity · Mexico*
+[Professional email](mailto:drinity@override.com.mx) · [Personal email](mailto:dritiny@proton.me) · [GitHub](https://github.com/Drinity)
 
 </div>
